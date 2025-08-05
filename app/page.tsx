@@ -815,43 +815,53 @@ export default function Portfolio() {
         </div>
       </section>
 
-      {/* Video Vlog Section */}
-      <section id="vlog" className="py-20 px-4 bg-muted/30">
-        <div className="container mx-auto max-w-4xl">
-          <div className="text-center space-y-6 mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold">My Internship Vlog</h2>
-            <p className="text-lg text-muted-foreground">
-              See a glimpse of my experience from nervous first day to confident last day.
-            </p>
-          </div>
+{/* Video Vlog Section */}
+<section id="vlog" className="py-20 px-4 bg-muted/30">
+  <div className="container mx-auto max-w-4xl">
+    <div className="text-center space-y-6 mb-12">
+      <h2 className="text-3xl md:text-4xl font-bold">My Internship Vlog</h2>
+      <p className="text-lg text-muted-foreground">
+        See a glimpse of my experience from nervous first day to confident last day.
+      </p>
+    </div>
 
-          <Card className="overflow-hidden">
-            <CardContent className="p-0">
-            <section id="vlog" className="mt-10 w-full max-w-4xl mx-auto px-4">
-              <video
-                className="w-full rounded-lg shadow-lg"
-                controls
-                poster="/placeholder.svg?height=300&width=300&text=OJT+Vlog"
-              >
-                <source src="/rosaryjane-ojt-vlog.mp4" type="video/mp4" />
-                Your browser does not support the video tag.
-              </video>
-              </section>
-
-            </CardContent>
-          </Card>
-
-          <div className="mt-8 text-center">
-            <p className="text-muted-foreground mb-4">
-              This vlog captures the highlights of my 6-week internship at the Commission on Elections (COMELEC) in Olongapo City. 
-              From assisting at the front desk and issuing voter’s certificates to organizing electoral documents and learning 
-              how to update the Voters Registry System (VRS), every week brought new challenges and growth. 
-              This journey not only sharpened my technical and organizational skills, 
-              but also helped me gain confidence in a real government office setting.
-            </p>
-          </div>
+    <Card className="overflow-hidden">
+      <CardContent className="p-0">
+        <div className="w-full aspect-video">
+          <iframe
+            src="https://drive.google.com/file/d/13P2Byns5VvoBtnT6Lxcxl8ZxNAJxyNVi/preview"
+            width="100%"
+            height="100%"
+            allow="autoplay"
+            className="w-full rounded-lg shadow-lg"
+          ></iframe>
         </div>
-      </section>
+      </CardContent>
+    </Card>
+
+    <div className="mt-8 text-center">
+      <p className="text-muted-foreground mb-4">
+        This vlog captures the highlights of my 6-week internship at the Commission on Elections (COMELEC) in Olongapo City. 
+        From assisting at the front desk and issuing voter’s certificates to organizing electoral documents and learning 
+        how to update the Voters Registry System (VRS), every week brought new challenges and growth. 
+        This journey not only sharpened my technical and organizational skills, 
+        but also helped me gain confidence in a real government office setting.
+      </p>
+    </div>
+    <div className="text-center mt-6">
+  <a
+    href="https://drive.google.com/file/d/13P2Byns5VvoBtnT6Lxcxl8ZxNAJxyNVi/view"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="inline-block px-6 py-3 bg-primary text-white rounded-lg shadow hover:bg-primary/90 transition"
+  >
+    Watch Internship Vlog on Google Drive
+  </a>
+</div>
+  </div>
+</section>
+
+
 
       {/* Contact Section */}
       <section id="contact" className="py-20 px-4">
